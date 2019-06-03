@@ -4,7 +4,7 @@ Zawartość:
 * [Zasady korzystania z gita](#zasady-korzystania-z-gita)
 * [Jak używać gita](#jak-używać-gita)
 * [Workflow](#workflow)
-* [Czegoś tu brakuje/Nie działa](#czegoś-tu-brakuje/nie-działa)
+* [Czegoś tu brakuje/Nie działa](#czegoś-tu-brakujenie-działa)
 
 ## Parę słów do grafików
 W folderze z projektem umieszczamy tylko pliki, które Unreal Engine przyjmuje, więc wszelkie *.psd, *.blend itp. najlepiej przechowujcie u siebie albo na jakimś cloud'zie.
