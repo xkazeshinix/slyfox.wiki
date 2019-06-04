@@ -16,6 +16,11 @@ remote: warning: See http://git.io/iEPt8g for more information.
 remote: warning: File Slyfox/Content/StarterContent/HDRI/HDRI_Epic_Courtyard_Daylight.uasset is 69.01 MB; this is larger than GitHub's recommended maximum file size of 50.00MB
 ```
 
+Informacja z help'a GitHub'a:
+>Conditions for large files
+>
+>GitHub will warn you when pushing files larger than 50 MB. You will not be allowed to push files larger than 100 MB.
+
 ## Zasady korzystania z gita
 Pracując z gitem **nie dopuszczamy** do sytuacji, w której kilka osób pracuje nad jednym plikiem, bo powstają konflikty, których (w naszym przypadku) nie da się rozwiązać.
 
